@@ -22,7 +22,6 @@ enableEmoji = true
 				Title = "Leonardo Stoppani"
 				Role = "PhD Student in Computer Science"
 				Affiliation = "[University of Pisa](https://www.di.unipi.it/)"
-				Advisors = "Advised by Davide Bacciu and Vincenzo Gervasi"
 				Office = "Room 329, Largo B. Pontecorvo 3, Pisa"
 				Interests = ["Diffusion models", "Controllable generation", "Video generation", "Compositional generation", "Inference-time guidance", "Scene graphs"]
 		[[languages.en.menu.main]]
@@ -50,7 +49,6 @@ enableEmoji = true
 				Title = "Leonardo Stoppani"
 				Role = "Dottorando in Informatica"
 				Affiliation = "[Università di Pisa](https://www.di.unipi.it/)"
-				Advisors = "Supervisori: Davide Bacciu e Vincenzo Gervasi"
 				Office = "Stanza 329, Largo B. Pontecorvo 3, Pisa"
 				Interests = ["Modelli di diffusione", "Generazione controllabile", "Generazione video", "Generazione composizionale", "Guida in fase di inferenza", "Scene graph"]
 		[[languages.it.menu.main]]
