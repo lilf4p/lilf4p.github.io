@@ -10,8 +10,10 @@
         <h1>{{ .Title | markdownify }}</h1>
       </header>
       <div class="home-role">
-        {{- with .Role }}<div class="role">{{ . | markdownify }}</div>{{ end }}
-        {{- with .Affiliation }}<div class="affiliation">{{ . | markdownify }}</div>{{ end }}
+        <div class="role-line">
+          {{- with .Role }}<span class="role">{{ . | markdownify }}</span>{{ end }}
+          {{- with .Affiliation }}<span class="sep"> · </span><span class="affiliation">{{ . | markdownify }}</span>{{ end }}
+        </div>
         {{- with .Advisors }}<div class="advisors">{{ . | markdownify }}</div>{{ end }}
         {{- with .Office }}<div class="office">{{ . | markdownify }}</div>{{ end }}
       </div>
