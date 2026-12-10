@@ -1,0 +1,7 @@
+# News items shown on the homepage. Newest first. Text is markdown.
+- date: "Nov 2026"
+  en: "New preprint: **[GraphSteer](https://lilf4p.github.io/graphsteer/)**, scene-graph steering for video diffusion models. [arXiv](https://arxiv.org/abs/2611.37241)"
+  it: "Nuovo preprint: **[GraphSteer](https://lilf4p.github.io/graphsteer/)**, guida tramite scene graph per modelli di diffusione video. [arXiv](https://arxiv.org/abs/2611.37241)"
+- date: "Feb 2026"
+  en: "Our paper on boundary-constrained diffusion for floorplan generation, from my internship at H&M AI Research, was accepted at **ESANN 2026**. [arXiv](https://arxiv.org/abs/2602.01949)"
+  it: "Il nostro articolo sulla generazione di planimetrie con modelli di diffusione, frutto del tirocinio presso H&M AI Research, è stato accettato a **ESANN 2026**. [arXiv](https://arxiv.org/abs/2602.01949)"

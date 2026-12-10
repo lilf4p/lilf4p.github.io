@@ -1,0 +1,31 @@
+# Publications list. Newest first.
+# Fields: title, authors (list), venue, year, selected (true = shown on homepage),
+# links (list of {name, url}), note (optional badge, e.g. "Oral"),
+# image (optional thumbnail, path under static/), tldr (optional one-line summary).
+- title: "Scene-Graph Steering for Video Diffusion Models"
+  authors: ["Leonardo Stoppani", "Donald Shenaj", "Davide Bacciu"]
+  venue: "arXiv preprint arXiv:2611.37241"
+  year: 2026
+  selected: true
+  image: "images/pubs/graphsteer.jpg"
+  tldr: "GraphSteer: training-free steering of text-to-video diffusion models with scene graphs, so multi-object relations hold across frames without a predefined layout."
+  links:
+    - name: arXiv
+      url: "https://arxiv.org/abs/2611.37241"
+    - name: PDF
+      url: "https://arxiv.org/pdf/2611.37241"
+    - name: Project page
+      url: "https://lilf4p.github.io/graphsteer/"
+
+- title: "Boundary-Constrained Diffusion Models for Floorplan Generation: Balancing Realism and Diversity"
+  authors: ["Leonardo Stoppani", "Davide Bacciu", "Shahab Mokarizadeh"]
+  venue: "European Symposium on Artificial Neural Networks (ESANN)"
+  year: 2026
+  selected: true
+  image: "images/pubs/floorplan.png"
+  tldr: "Boundary cross-attention for floorplan diffusion, plus a Diversity Score that exposes the diversity collapse FID misses."
+  links:
+    - name: arXiv
+      url: "https://arxiv.org/abs/2602.01949"
+    - name: PDF
+      url: "https://arxiv.org/pdf/2602.01949"

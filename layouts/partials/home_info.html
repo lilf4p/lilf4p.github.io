@@ -1,21 +1,67 @@
-{{- /* Site-level override of theme home_info to add a profile image on the left. */ -}}
+{{- /* Site-level override of the theme's home_info: academic profile homepage. */ -}}
 {{- with site.Params.homeInfoParams }}
-<article class="first-entry home-info">
-	<div class="home-info-wrapper">
-		{{- $img := site.Params.profilePicture | default "images/profile.jpg" -}}
-		<img src="{{ $img | relURL }}" class="home-info-profile-img"
-			alt="{{ site.Params.profileImageAlt | default site.Title }}">
-		<div>
-			<header class="entry-header">
-				<h1>{{ .Title | markdownify }}</h1>
-			</header>
-			<div class="entry-content">
-				{{ .Content | markdownify }}
-			</div>
-			<footer class="entry-footer">
-				{{ partial "social_icons.html" (dict "align" site.Params.homeInfoParams.AlignSocialIconsTo) }}
-			</footer>
-		</div>
-	</div>
+<article class="first-entry home-info academic-home">
+  <div class="home-info-wrapper">
+    {{- $img := site.Params.profilePicture | default "images/profile.jpg" -}}
+    <img src="{{ $img | relURL }}" class="home-info-profile-img"
+      alt="{{ site.Params.profileImageAlt | default site.Title }}">
+    <div class="home-info-text">
+      <header class="entry-header">
+        <h1>{{ .Title | markdownify }}</h1>
+      </header>
+      <div class="home-role">
+        {{- with .Role }}<div class="role">{{ . | markdownify }}</div>{{ end }}
+        {{- with .Affiliation }}<div class="affiliation">{{ . | markdownify }}</div>{{ end }}
+        {{- with .Advisors }}<div class="advisors">{{ . | markdownify }}</div>{{ end }}
+        {{- with .Office }}<div class="office">{{ . | markdownify }}</div>{{ end }}
+      </div>
+      <footer class="entry-footer">
+        {{ partial "social_icons.html" (dict "align" .AlignSocialIconsTo) }}
+      </footer>
+    </div>
+  </div>
 </article>
+
+<section class="home-section home-bio">
+  {{ $.Params.bio | $.RenderString (dict "display" "block") }}
+</section>
+
+{{- with .Interests }}
+<section class="home-section">
+  <h2 class="home-section-title">{{ i18n "research_interests" }}</h2>
+  <ul class="interest-tags">
+    {{- range . }}<li>{{ . }}</li>{{ end }}
+  </ul>
+</section>
+{{- end }}
+
+{{- $lang := site.Language.Lang }}
+{{- with site.Data.news }}
+<section class="home-section">
+  <h2 class="home-section-title">{{ i18n "news" }}</h2>
+  <ul class="news-list">
+    {{- range first 6 . }}
+    <li><span class="news-date">{{ .date }}</span><span class="news-text">{{ (index . $lang | default .en) | markdownify }}</span></li>
+    {{- end }}
+  </ul>
+</section>
+{{- end }}
+
+{{- with where site.Data.publications "selected" true }}
+<section class="home-section">
+  <h2 class="home-section-title">{{ i18n "selected_publications" }}</h2>
+  <ul class="pubs">
+    {{- range . }}
+    {{ partial "publication.html" . }}
+    {{- end }}
+  </ul>
+  {{- with site.GetPage "/publications" }}
+  <p class="see-all"><a href="{{ .RelPermalink }}">{{ i18n "all_publications" }} →</a></p>
+  {{- end }}
+</section>
+{{- end }}
+
+{{- if where site.RegularPages "Type" "in" site.Params.mainSections }}
+<h2 class="home-section-title home-posts-title">{{ i18n "recent_posts" }}</h2>
+{{- end }}
 {{- end -}}

@@ -1,0 +1,12 @@
+- id: research_interests
+  translation: "Research interests"
+- id: news
+  translation: "News"
+- id: selected_publications
+  translation: "Selected publications"
+- id: all_publications
+  translation: "All publications"
+- id: recent_posts
+  translation: "Recent posts"
+- id: education
+  translation: "Education"

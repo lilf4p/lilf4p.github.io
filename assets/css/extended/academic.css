@@ -1,0 +1,269 @@
+/* Academic homepage, publications and news styling (on top of PaperMod). */
+
+/* ---------- Profile header ---------- */
+.academic-home {
+	margin-bottom: 1.5rem;
+}
+
+.home-info-wrapper {
+	display: flex;
+	align-items: center;
+	gap: 2rem;
+}
+
+.home-info-profile-img {
+	flex: 0 0 auto;
+	width: 160px;
+	height: 160px;
+	border-radius: 50%;
+	object-fit: cover;
+	box-shadow: 0 0 0 4px var(--entry), 0 0 0 5px var(--border);
+}
+
+.academic-home .entry-header h1 {
+	font-size: 2.1rem;
+	margin-bottom: 0.4rem;
+}
+
+.home-role {
+	color: var(--secondary);
+	line-height: 1.55;
+	font-size: 1rem;
+}
+
+.home-role .advisors {
+	font-size: 0.93rem;
+}
+
+.home-role .role {
+	color: var(--primary);
+	font-weight: 500;
+}
+
+.home-role a {
+	box-shadow: 0 1px 0 var(--secondary);
+}
+
+.academic-home .entry-footer {
+	margin-top: 0.9rem;
+}
+
+/* ---------- Sections ---------- */
+.home-section {
+	margin: 2.2rem 0;
+}
+
+.home-section-title {
+	font-size: 0.85rem;
+	font-weight: 600;
+	letter-spacing: 0.08em;
+	text-transform: uppercase;
+	color: var(--secondary);
+	border-bottom: 1px solid var(--border);
+	padding-bottom: 0.4rem;
+	margin-bottom: 1rem;
+}
+
+.home-posts-title {
+	margin-top: 2.2rem;
+}
+
+.home-bio p {
+	line-height: 1.75;
+	margin-bottom: 1rem;
+}
+
+.home-bio a,
+.news-text a,
+.see-all a,
+.post-content .pub-links a {
+	box-shadow: 0 1px 0 var(--primary);
+}
+
+/* ---------- Research interests ---------- */
+.interest-tags {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.5rem;
+	list-style: none;
+	padding: 0;
+	margin: 0;
+}
+
+.interest-tags li {
+	padding: 0.25rem 0.8rem;
+	border: 1px solid var(--border);
+	border-radius: 999px;
+	background: var(--entry);
+	font-size: 0.9rem;
+}
+
+/* ---------- News ---------- */
+.news-list {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+}
+
+.news-list li {
+	display: grid;
+	grid-template-columns: 5.5rem 1fr;
+	gap: 1rem;
+	padding: 0.45rem 0;
+	line-height: 1.6;
+}
+
+.news-date {
+	color: var(--secondary);
+	font-variant-numeric: tabular-nums;
+	font-size: 0.9rem;
+	padding-top: 0.1rem;
+}
+
+.news-text p {
+	margin: 0;
+}
+
+/* ---------- Publications ---------- */
+ul.pubs,
+.post-content ul.pubs {
+	list-style: none;
+	padding: 0;
+	margin: 0;
+}
+
+.pubs .pub,
+.post-content .pubs .pub {
+	padding: 0.9rem 1rem;
+	margin: 0 0 0.75rem;
+	border: 1px solid var(--border);
+	border-left: 3px solid var(--primary);
+	border-radius: var(--radius);
+	background: var(--entry);
+	line-height: 1.55;
+}
+
+.pubs .pub.has-thumb {
+	display: grid;
+	grid-template-columns: 200px 1fr;
+	gap: 1.1rem;
+	align-items: start;
+}
+
+.pub-thumb {
+	background: #fff;
+	border-radius: 6px;
+	overflow: hidden;
+	border: 1px solid var(--border);
+	aspect-ratio: 16 / 10;
+	display: flex;
+	align-items: center;
+	justify-content: center;
+}
+
+.pub-thumb img,
+.post-content .pub-thumb img {
+	width: 100%;
+	height: 100%;
+	object-fit: contain;
+	margin: 0;
+	transition: transform 0.25s ease;
+}
+
+.pub:hover .pub-thumb img {
+	transform: scale(1.04);
+}
+
+.pub-tldr {
+	margin-top: 0.35rem;
+	font-size: 0.9rem;
+	line-height: 1.5;
+}
+
+.pub-title {
+	font-weight: 600;
+	font-size: 1.02rem;
+}
+
+.pub-authors {
+	margin-top: 0.15rem;
+	font-size: 0.93rem;
+}
+
+.pub-venue {
+	color: var(--secondary);
+	font-size: 0.93rem;
+}
+
+.pub-note {
+	display: inline-block;
+	margin-left: 0.4rem;
+	padding: 0 0.45rem;
+	border-radius: 4px;
+	background: var(--tertiary);
+	color: var(--primary);
+	font-style: normal;
+	font-size: 0.8rem;
+	font-weight: 600;
+}
+
+.pub-links {
+	margin-top: 0.45rem;
+	display: flex;
+	flex-wrap: wrap;
+	gap: 0.4rem;
+}
+
+.pub-links a,
+.post-content .pub-links a {
+	padding: 0.05rem 0.6rem;
+	border: 1px solid var(--border);
+	border-radius: 4px;
+	font-size: 0.82rem;
+	box-shadow: none;
+}
+
+.pub-links a:hover {
+	background: var(--tertiary);
+}
+
+.post-content .pub-year {
+	margin: 1.8rem 0 0.8rem;
+	font-size: 1.2rem;
+	color: var(--secondary);
+}
+
+.see-all {
+	margin-top: 0.5rem;
+	font-size: 0.95rem;
+}
+
+/* ---------- Mobile ---------- */
+@media (max-width: 640px) {
+	.home-info-wrapper {
+		flex-direction: column;
+		text-align: center;
+		gap: 1rem;
+	}
+
+	.home-info-profile-img {
+		width: 120px;
+		height: 120px;
+	}
+
+	.academic-home .social-icons {
+		justify-content: center;
+		display: flex;
+		flex-wrap: wrap;
+	}
+
+	.pubs .pub.has-thumb {
+		grid-template-columns: 1fr;
+		gap: 0.7rem;
+	}
+
+	.news-list li {
+		grid-template-columns: 1fr;
+		gap: 0.1rem;
+	}
+}

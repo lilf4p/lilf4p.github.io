@@ -1,7 +1,7 @@
 baseURL = 'https://lilf4p.github.io/'
 defaultContentLanguage = 'en'
 defaultContentLanguageInSubdir = false
-title = "Leonardo's Webpage"
+title = "Leonardo Stoppani"
 theme = 'PaperMod'
 enableEmoji = true
 
@@ -20,35 +20,27 @@ enableEmoji = true
 		[languages.en.params]
 			[languages.en.params.homeInfoParams]
 				Title = "Leonardo Stoppani"
-				Content = '''
-👨🏻‍🎓 PhD Student in Computer Science at University of Pisa
-
-📌 Room 304, Department of Computer Science
-'''
+				Role = "PhD Student in Computer Science"
+				Affiliation = "[University of Pisa](https://www.unipi.it/) · Department of Computer Science"
+				Advisors = "Advised by Davide Bacciu and Vincenzo Gervasi"
+				Office = "Room 329, Largo B. Pontecorvo 3, Pisa"
+				Interests = ["Diffusion models", "Controllable generation", "Video generation", "Compositional generation", "Inference-time guidance", "Scene graphs"]
 		[[languages.en.menu.main]]
 			name = "Home"
 			url = "/"
 			weight = 1
 		[[languages.en.menu.main]]
-			name = "About Me"
-			url = "/about/"
+			name = "Publications"
+			url = "/publications/"
 			weight = 2
 		[[languages.en.menu.main]]
-			name = "Posts"
+			name = "Blog"
 			url = "/posts/"
 			weight = 3
 		[[languages.en.menu.main]]
-			name = "Tags"
-			url = "/tags/"
-			weight = 4
-		[[languages.en.menu.main]]
-			name = "Archive"
-			url = "/archives/"
-			weight = 5
-		[[languages.en.menu.main]]
-			name = "🔍"
+			name = "Search"
 			url = "/search/"
-			weight = 6
+			weight = 4
 
 	[languages.it]
 		languageName = "Italiano"
@@ -56,57 +48,60 @@ enableEmoji = true
 		[languages.it.params]
 			[languages.it.params.homeInfoParams]
 				Title = "Leonardo Stoppani"
-				Content = '''
-👨🏻‍🎓 Dottorando in Informatica presso Università di Pisa
-
-📌 Stanza 304, Dipartimento di Informatica
-'''
+				Role = "Dottorando in Informatica"
+				Affiliation = "[Università di Pisa](https://www.unipi.it/) · Dipartimento di Informatica"
+				Advisors = "Supervisori: Davide Bacciu e Vincenzo Gervasi"
+				Office = "Stanza 329, Largo B. Pontecorvo 3, Pisa"
+				Interests = ["Modelli di diffusione", "Generazione controllabile", "Generazione video", "Generazione composizionale", "Guida in fase di inferenza", "Scene graph"]
 		[[languages.it.menu.main]]
 			name = "Home"
 			url = "/it/"
 			weight = 1
 		[[languages.it.menu.main]]
-			name = "Chi Sono"
-			url = "/it/about/"
+			name = "Pubblicazioni"
+			url = "/it/publications/"
 			weight = 2
 		[[languages.it.menu.main]]
-			name = "Articoli"
+			name = "Blog"
 			url = "/it/posts/"
 			weight = 3
 		[[languages.it.menu.main]]
-			name = "Tag"
-			url = "/it/tags/"
-			weight = 4
-		[[languages.it.menu.main]]
-			name = "Archivio"
-			url = "/it/archives/"
-			weight = 5
-		[[languages.it.menu.main]]
-			name = "🔍"
+			name = "Cerca"
 			url = "/it/search/"
-			weight = 6
+			weight = 4
 
 [params]
 	ShowLanguageSelector = true
 	disableThemeToggle = false
 	hideSiteTitle = true
 	profilePicture = "images/profile.jpg"
-	profileImageAlt = "It's me :)!"
+	profileImageAlt = "Portrait of Leonardo Stoppani"
+	authorName = "Leonardo Stoppani"
+	mainSections = ["posts"]
 
 	[[params.socialIcons]]
 	name = "googlescholar"
-	url = "https://scholar.google.com/citations?view_op=list_works&hl=it&user=7g_ykFMAAAAJ&gmla=APjjwuaB22qMKQ-CI7nMSnmDL5MLeB_V6xzfquliTndpC6ltu3hH9rqkcIBD-40iykgmxUIWZ0Zy4W4_YSU6fbQRxBssx8M07F7issWuTNiHko_ejDIWsKfK2OE"
+	title = "Google Scholar"
+	url = "https://scholar.google.com/citations?user=7g_ykFMAAAAJ"
+
+	[[params.socialIcons]]
+	name = "orcid"
+	title = "ORCID"
+	url = "https://orcid.org/0009-0008-6303-9443"
 
 	[[params.socialIcons]]
 	name = "github"
+	title = "GitHub"
 	url = "https://github.com/lilf4p"
 
 	[[params.socialIcons]]
 	name = "linkedin"
+	title = "LinkedIn"
 	url = "https://www.linkedin.com/in/leonardo-stoppani"
 
 	[[params.socialIcons]]
 	name = "email"
+	title = "Email"
 	url = "mailto:leonardo.stoppani@phd.unipi.it"
 
 [caches]
@@ -114,6 +109,6 @@ enableEmoji = true
     dir = ':cacheDir/images'
 
 [params.meta]
-  description = "Leonardo Stoppani's personal webpage"
+  description = "Leonardo Stoppani, PhD student at the University of Pisa working on diffusion models and generative AI."
   author = "Leonardo Stoppani"
   favicon = false

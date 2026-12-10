@@ -1,0 +1,15 @@
+{{- /* Full publication list grouped by year, newest first. Usage: {{< publications >}} */ -}}
+{{- $pubs := site.Data.publications -}}
+{{- $years := slice -}}
+{{- range $pubs }}{{ $years = $years | append .year }}{{ end -}}
+<div class="pub-list">
+{{- range sort ($years | uniq) "value" "desc" }}
+  {{- $y := . }}
+  <h2 class="pub-year">{{ $y }}</h2>
+  <ul class="pubs">
+  {{- range where $pubs "year" $y }}
+    {{ partial "publication.html" . }}
+  {{- end }}
+  </ul>
+{{- end }}
+</div>
